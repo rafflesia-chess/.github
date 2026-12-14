@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/rafflesia-chess/rafflesia/main/logo.svg" align="right" height="139" alt="rafflesia logo, a red flower with five spotted petals and a white chess knight in its cup, in front of green leaves" />
+<img src="https://raw.githubusercontent.com/rafflesia-chess/rafflesia/main/logo.png" align="right" height="139" alt="rafflesia logo, a white chess knight in a forest with red rafflesia flowers" />
 
 # Rafflesia
 
