@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/rafflesia-chess/rafflesia/main/logo.png" align="right" height="139" alt="rafflesia logo, a white chess knight in a forest with red rafflesia flowers" />
+<img src="https://raw.githubusercontent.com/rafflesia-chess/rafflesia/main/logo.png" align="right" height="139" alt="rafflesia logo, a photo of a green lizard on a branch" />
 
 # Rafflesia
 
